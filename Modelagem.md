@@ -1,0 +1,1 @@
+~ como o projeto vai ser feito?
